@@ -1,0 +1,59 @@
+# Brand source material: kept locally, not published to GitHub Pages
+/# HEART & SOL.txt
+/assort. logo/
+/bag logo/
+/branding/
+/cali design/
+/front logo design/
+/heart and sun logo/
+/men/
+/characters/
+/state designs/
+
+# Secrets: API keys must never be published
+.env
+.env.*
+
+# Local dev config
+/.claude/
+
+# OS clutter
+Thumbs.db
+.DS_Store
+
+# Original full-quality generated clips (web copies live in images/)
+/media_src/
+
+# Print-ready logo masters for Canva and Printify (not part of the website)
+/print_masters/
+
+# Codex image bank flow and its output (local only, not part of the website)
+/Image_Gen_Bank/
+/prompt_packs/
+/output video bank/
+/final video bank/
+/music/
+/shoot/
+/.agents/
+
+# Printify product-development flow and all API state (local only)
+/printify_product_flow/
+
+# Social caption/posting hub output (local only, not part of the website)
+/staging content/
+
+# Local agent/runtime state
+/.codex/
+/NVIDIA Corporation/
+
+# All local tooling and content flows (build scripts, image/video/social/Printify
+# flows). Not part of the published website; the generated sitemap.xml and
+# robots.txt are committed, so the live site needs nothing from here.
+/tools/
+# Build config for the sitemap tool; the generated sitemap.xml is served, not this.
+/site.json
+
+# Agent and project docs (local only; Pages would serve them publicly)
+/AGENTS.md
+/CLAUDE.md
+/README.md
